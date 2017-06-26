@@ -57,7 +57,9 @@ Here are my expectations for how you will conduct your research:
 
 ## This Repository and Wiki
 
-Please help keep this repo and wiki up to date! Add useful files, documents, or demos so that we can all benefit!
+Please help keep this repo and wiki up to date! 
+Add useful files, documents, or demos so that we can all benefit!
+If you find a great resource, or a new trick, please share with the group, and add a page to this wiki.
 
 ## Other Ressources
 
