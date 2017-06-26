@@ -4,34 +4,60 @@ Here is a list of the important things for you to complete in order to work with
 
 ## Python
 
-To get started with your research, your most important task is to get up and running with python. Please look though  
+To get started with your research, your most important task is to get up and running with python. Please look though the pages [Python](https://github.com/alexieleauthaud/RedWoodTools/wiki/Python) and [NoteBooks](https://github.com/alexieleauthaud/RedWoodTools/wiki/NoteBooks) to get up and running.
 
-First, install Python by using the Anaconda distribution: [Anaconda Python](https://www.continuum.io/downloads).
+## Slack Chat
 
-My recommendation is to install Python 3.x and if you need Python 2 for something, then install Python 2 into a virtual environment.
+We have a Slack channel for regular communication. Send me an email and remind me to add you to our Slack channel. Slack is great for quick day-to-day messages, but is not a good way to keep track of plots and progress on your project. In order to keep track of your project, we will use GitHub and the wiki associated with github (like this one!).
 
-Jypter notebook
+## GitHub
+
+Make a github account for yourself [GitHub account](https://github.com/join).
+
+Request the [Student Developed Pack](https://education.github.com) which is free and will give you an unlimited number of private repositories.
+
+Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year).
+
+Start a new repository for each new project that you are working on. Start a wiki page for your project. **I expect you to document your progress using this wiki space.**
+
+Add a link to your project repository to the wiki page of our groups private repository (e.g RedWoods2017)
+
+Become familiar with how to use git. There are plenty of tutorials online. 
+
+Note: there is a 1Gb limit on repositories. Therefore, don't add huge files to your repository! You should make sure that all your code for your project is on github. But don't add data files (unless they are small).
 
 ## Latex
 
-## Latex
+We will write papers on latex, become familiar with latex! There are plenty of tutorials online. This repository contains some common latex templates.
+
+I'd recommend getting [TexPad](https://www.texpad.com) for editing tex on your computer, I find that it makes paper writing faster.
+
+## Bibdesk
+
+You need a system to manage references. I would recommend using [BibDesk](BibDesk). I maintain one giant file (all_refs.bib) that contains all my references and I just add new references with time. On ADS simply look at the bottom for "bibtex entry for this abstract". You will end up on a page like [this one.](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2012ApJ...744..159L&data_type=BIBTEX&db_key=AST&nocookieset=1). Copy paste the "@ARTICLE ..." text into BibDesk. Use command K to generate an automatic citation key. Save the file!
+
+You can also use Bibdesk to keep track of the PDFs of papers that you want to pull up often. Don't save PDFs for all your references, just the papers that you want to have handy. I save my PDFs under dropbox so that I can access them from both my desktop and from my laptop. This will come in handy: [ADSBIBDESK](https://pypi.python.org/pypi/adsbibdesk/3.2.0). Learn how to use it!
 
 ## Overleaf
 
-texpad
+Sometimes we will use an online paper editor to work on paper together. We will use the [Overleaf](https://www.overleaf.com) online system.
 
-## Slack Chat
+Sign up for an overleaf account.
 
 ## Group Meetings
 
 ## Expectations
 
-Here are my expectations for how you will 
+Here are my expectations for how you will conduct your research:
 
 * keep regular backups of your work 
 * join group meetings
 * join morning coffee
 * 
+
+## This Repository and Wiki
+
+Please help keep this repo and wiki up to date! Add useful files, documents, or demos so that we can all benefit!
 
 ## Other Ressources
 
