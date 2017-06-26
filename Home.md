@@ -16,7 +16,7 @@ Make a github account for yourself [GitHub account](https://github.com/join).
 
 Request the [Student Developed Pack](https://education.github.com) which is free and will give you an unlimited number of private repositories.
 
-Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year).
+Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year). The team repository is different than your repository for your project.
 
 Start a new repository for each new project that you are working on. Start a wiki page for your project. **I expect you to document your progress using this wiki space.**
 
@@ -54,15 +54,19 @@ Sign up for an overleaf account.
 
 ## Group Meetings
 
+We will have weekly group meetings. You should expect to present a quick update on your project at group meetings. To present an update you can upload a figure, or a notebook to the team wiki (e.g. e.g RedWoods2017). Please upload the update to your directory ahead of the meeting. If you don't have an update, you may also decide to briefly discuss an interesting paper that you read.
+
 ## Expectations
 
 Here are my expectations for how you will conduct your research:
 
 * keep regular backups of your work 
-* put your project on github
-* join group meetings
+* put your project on Github
+* keep you github wiki up to date
+* join group meetings and present at group meeting
 * read the archive and join morning coffee
-* 
+* don't let yourself get too stuck or bogged down in a problem. If you have been working on a problem for more than 2 days then ask for help! 
+* our goal is for you to publish: stay focused on this goal!
 
 ## Evernote
 
