@@ -4,7 +4,9 @@ Here is a list of the important things for you to complete in order to work with
 
 ## Python
 
-Anaconda
+Install Python by using the Anaconda distribution: [Anaconda Python](https://www.continuum.io/downloads).
+
+My recommendation is to install Python 3.x and if you need Python 2 for something, then install Python 2 into a virtual environment.
 
 Jypter notebook
 
