@@ -38,6 +38,14 @@ You need a system to manage references. I would recommend using [BibDesk](BibDes
 
 You can also use Bibdesk to keep track of the PDFs of papers that you want to pull up often. Don't save PDFs for all your references, just the papers that you want to have handy. I save my PDFs under dropbox so that I can access them from both my desktop and from my laptop. This will come in handy: [ADSBIBDESK](https://pypi.python.org/pypi/adsbibdesk/3.2.0). Learn how to use it!
 
+## Dropbox
+
+Get a (free up to 5 Gb) dropbox account. You can use it to easily share files.
+
+## Vox Charta
+
+Get a [Vox Charta](http://ucsc.voxcharta.org) account and join the UCSC portal.
+
 ## Overleaf
 
 Sometimes we will use an online paper editor to work on paper together. We will use the [Overleaf](https://www.overleaf.com) online system.
@@ -51,14 +59,18 @@ Sign up for an overleaf account.
 Here are my expectations for how you will conduct your research:
 
 * keep regular backups of your work 
+* put your project on github
 * join group meetings
-* join morning coffee
+* read the archive and join morning coffee
 * 
 
 ## Evernote
 
 It is important that you find a way to keep notes on what you are doing, where your files are located, and so on and so forth. While you may not have many files right now, you will quickly discover that it may become difficult to find code that you wrote only a year ago! I'd recommend getting [Evernote](https://evernote.com). I use it to keep notes on **everything**.
 
+## Sync between computers
+
+If you have both a laptop and a desktop, I'd recommend using _rsync_ in order to sync the two computers together.
 ## This Repository and Wiki
 
 Please help keep this repo and wiki up to date! 
