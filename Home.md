@@ -55,11 +55,15 @@ Here are my expectations for how you will conduct your research:
 * join morning coffee
 * 
 
+## Evernote
+
+It is important that you find a way to keep notes on what you are doing, where your files are located, and so on and so forth. While you may not have many files right now, you will quickly discover that it may become difficult to find code that you wrote only a year ago! I'd recommend getting [Evernote](https://evernote.com). I use it to keep notes on **everything**.
+
 ## This Repository and Wiki
 
 Please help keep this repo and wiki up to date! 
 Add useful files, documents, or demos so that we can all benefit!
-If you find a great resource, or a new trick, please share with the group, and add a page to this wiki.
+If you find a great resource, or a new trick, please share with the group, and add a page to this wiki. Don't ask me before adding something, just go ahead and do so!
 
 ## Other Ressources
 
