@@ -4,7 +4,7 @@ Here is a list of the important things for you to complete in order to work with
 
 ## Python
 
-To get started with your research, your most important task is to get up and running with python. Please look though 
+To get started with your research, your most important task is to get up and running with python. Please look though  
 
 First, install Python by using the Anaconda distribution: [Anaconda Python](https://www.continuum.io/downloads).
 
