@@ -4,7 +4,9 @@ Here is a list of the important things for you to complete in order to work with
 
 ## Python
 
-Install Python by using the Anaconda distribution: [Anaconda Python](https://www.continuum.io/downloads).
+To get started with your research, your most important task is to get up and running with python.
+
+First, install Python by using the Anaconda distribution: [Anaconda Python](https://www.continuum.io/downloads).
 
 My recommendation is to install Python 3.x and if you need Python 2 for something, then install Python 2 into a virtual environment.
 
