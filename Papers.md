@@ -1,6 +1,5 @@
 # Papers
 
-
 I expect you to read the archive and to become familiar with the literature in your field.
 
 To get started, please familiarize yourself with these papers:
@@ -12,6 +11,10 @@ To get started, please familiarize yourself with these papers:
 * [Mandelbaum et al. 2017](http://adsabs.harvard.edu/abs/2016MNRAS.457.3200M)
 
 * [Hearin et al. 2016 HaloTools](http://adsabs.harvard.edu/abs/2016arXiv160604106H)
+
+* [Diemer et al. 2015](http://adsabs.harvard.edu/abs/2015ApJ...799..108D)
+
+* [Diemer et al. 2014](http://adsabs.harvard.edu/abs/2014ApJ...789....1D)
 
 * [Rykoff et al 2014 redMaPPer](http://adsabs.harvard.edu/abs/2014ApJ...785..104R)
 
