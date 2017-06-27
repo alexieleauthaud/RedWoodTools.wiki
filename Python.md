@@ -27,6 +27,12 @@ Follow these [Tutorials.](http://www.astropy.org/astropy-tutorials/). These tuto
 
 ## Python Editor
 
-Many people like this 
+Many people like the [Sublime Text python editor.](https://www.sublimetext.com)
 
 ## Other tutorials
+
+Learn python for astronomers with these tutorials.
+
+[Practical python for Astronomers](http://www.astrobetter.com/blog/2011/05/25/python4astronomers/)
+
+
