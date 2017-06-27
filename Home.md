@@ -1,6 +1,6 @@
 # Welcome to our Research Group!
 
-This page contains a list of tools to get you up and running. The repository contains demo files and other useful goodies. This list may sounds long, but completing these steps right away will save you a lot of time down the line. To begin working with our group, please start by going through this list and install and become familiar with these tools.
+This page contains a list of tools to get you up and running. The repository contains demo files and other useful goodies. This list may sounds long, but completing these steps right away will save you a lot of time down the line. To begin working with our group, please start by going through this list, install, and become familiar with these tools.
 
 ## Python
 
