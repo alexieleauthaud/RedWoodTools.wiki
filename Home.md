@@ -46,11 +46,14 @@ Get a (free up to 5 Gb) dropbox account. You can use it to easily share files.
 
 Get a [Vox Charta](http://ucsc.voxcharta.org) account and join the UCSC portal.
 
-To get started, familiarize yourself with these [Papers](https://github.com/alexieleauthaud/RedWoodTools/wiki/Papers) and
+To get started, familiarize yourself with these [Papers](https://github.com/alexieleauthaud/RedWoodTools/wiki/Papers).
 
-I expect you to read the archive and to become familiar with the literature in your field. If you see a paper of interest to the group, please post in the slack channel.
+I expect you to read the archive and to become familiar with the literature in your field. If you see a paper of interest to the group, please post in our slack channel.
 
 Some other references and materials to become familiar with: [other reading materials ](https://github.com/alexieleauthaud/RedWoodTools/wiki/Other-Reading-Materials)
+
+You can also search for paper on [ADS](http://adsabs.harvard.edu/ads_abstracts.html).
+To search for a paper by Alice Alien type ^Alien in the search box.
 
 ## Overleaf
 
