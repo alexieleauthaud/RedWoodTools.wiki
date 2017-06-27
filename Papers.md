@@ -8,6 +8,8 @@ To get started, please familiarize yourself with these papers:
 
 * [Leauthaud et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.467.3024L)
 
+* [Hildebrandt et al 2017, KiDS 450](http://adsabs.harvard.edu/abs/2017MNRAS.465.1454H)
+
 * [Mandelbaum et al. 2017](http://adsabs.harvard.edu/abs/2016MNRAS.457.3200M)
 
 * [Hearin et al. 2016 HaloTools](http://adsabs.harvard.edu/abs/2016arXiv160604106H)
