@@ -18,7 +18,7 @@ Request the [Student Developers Pack](https://education.github.com) which is fre
 
 Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year). The team repository is independent from your repository for your project.
 
-Start a new repository for each new project that you are working on. Start a wiki page for your project. **I expect you to document your progress using this wiki space.** Go to _settings_ and _collaborators_ and add me as a collaborator on your project.
+Start a new repository for each new project that you are working on. Start a wiki page for your project. **I expect you to document your progress using this wiki space** (check out how other team members use their [wiki space](https://github.com/egentry/dwarf_photo-z/wiki)). Go to _settings_ and _collaborators_ and add me as a collaborator on your project.
 
 Add a link to your project repository to the wiki page of our groups private repository (e.g RedWoods2017)
 
