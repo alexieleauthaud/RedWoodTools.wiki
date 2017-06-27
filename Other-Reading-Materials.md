@@ -1,6 +1,6 @@
 # Other Reading Materials
 
-* Barbara Ryden Cosmology lectures: [lectures](https://www.youtube.com/watch?v=ndSD9U34-gM)
+* Barbara Ryden Cosmology [lectures.](https://www.youtube.com/watch?v=ndSD9U34-gM)
 
 * David Weinberg [Observational Probes of Cosmic Acceleration](https://arxiv.org/abs/1201.2434)
 
