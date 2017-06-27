@@ -1,4 +1,6 @@
-# Getting Started with Jypter Notebooks
+# Getting Started with Jupyter Notebooks
+
+These days, you are likely to do most of your coding in Jupyter notebooks. The Jupyter app should already come installed with Anaconda.
 
 ## Issue with Sierra
 
@@ -28,3 +30,7 @@ For example, to make better plots, you can add to this file:
     plt.rcParams['figure.facecolor'] = 'w'
     plt.rcParams['font.family'] = 'serif'
     plt.rcParams['font.size'] = 12.0
+
+# Learn the Basics
+
+Learn the [basics](http://nbviewer.jupyter.org/github/jupyter/notebook/blob/master/docs/source/examples/Notebook/Notebook%20Basics.ipynb).
