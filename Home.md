@@ -50,6 +50,8 @@ To get started, familiarize yourself with these [Papers](https://github.com/alex
 
 I expect you to read the archive and to become familiar with the literature in your field. If you see a paper of interest to the group, please post in the slack channel.
 
+Some other references and materials to become familiar with: [other reading materials ](https://github.com/alexieleauthaud/RedWoodTools/wiki/Other-Reading-Materials)
+
 ## Overleaf
 
 Sometimes we will use an online paper editor to work on paper together. We will use the [Overleaf](https://www.overleaf.com) online system.
@@ -58,7 +60,7 @@ Sign up for an overleaf account.
 
 ## Group Meetings
 
-We will have weekly group meetings. You should expect to present a quick update on your project at group meetings. To present an update you can upload a figure, or a notebook to the team wiki (e.g. e.g RedWoods2017). Please upload the update to your directory ahead of the meeting. If you don't have an update, you may also decide to briefly discuss an interesting paper that you read.
+We will have weekly group meetings. You should expect to present a quick update on your project at group meetings. To present an update you can upload a figure, or a notebook to the team wiki (e.g. e.g RedWoods2017). Please upload the update to your directory ahead of the meeting. If you don't have an update, you may also decide to briefly discuss an interesting paper that you read. Please post the link to the paper on the wiki for group meetings.
 
 ## Expectations
 
