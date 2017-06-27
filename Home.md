@@ -75,18 +75,15 @@ Come up with a smart and sustainable directory structure right from the beginnin
 
 
 * Work: putting all you work under one directory makes it easier to Rsync just this directory
-        - Project 1
+        *Project 1
             - Code : this is your git repository
             - Figures : you might choice to put the figures in the repository 
-       - Presentations
-
-       - Papers
-
-       - SideProjects: small tasks that you do for random people
+       Presentations
+       Papers
+       SideProjects: small tasks that you do for random people
              - Bob
              - Alice
-
-       - Proposals
+       Proposals
 * Private
 * Data : keep all your data stored in a separate directory. You may fill up your hard disk in which case it will then be easy to move the /Data directory into a separate hard drive for example. You may also want to exclude certain parts of the /Data directory from backup.
 
