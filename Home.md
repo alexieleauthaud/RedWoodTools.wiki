@@ -61,22 +61,6 @@ Sometimes we will use an online paper editor to work on paper together. We will 
 
 Sign up for an overleaf account.
 
-## Group Meetings
-
-We will have weekly group meetings. You should expect to present a quick update on your project at group meetings. To present an update you can upload a figure, or a notebook to the team wiki (e.g. e.g RedWoods2017). Please upload the update to your directory ahead of the meeting. If you don't have an update, you may also decide to briefly discuss an interesting paper that you read. Please post the link to the paper on the wiki for group meetings.
-
-## Expectations
-
-Here are my expectations for how you will conduct your research:
-
-* keep regular backups of your work 
-* put your project on Github
-* keep you github wiki up to date
-* join group meetings and present at group meeting
-* read the archive and join morning coffee
-* don't let yourself get too stuck or bogged down in a problem. If you have been working on a problem for more than 2 days then ask for help! 
-* our goal is for you to publish: stay focused on this goal!
-
 ## Evernote
 
 It is important that you find a way to keep notes on what you are doing, where your files are located, and so on and so forth. While you may not have many files right now, you will quickly discover that it may become difficult to find code that you wrote only a year ago! I'd recommend getting [Evernote](https://evernote.com). I use it to keep notes on **everything**.
@@ -84,6 +68,7 @@ It is important that you find a way to keep notes on what you are doing, where y
 ## Sync between computers
 
 If you have both a laptop and a desktop, I'd recommend using _rsync_ in order to sync the two computers together.
+
 ## This Repository and Wiki
 
 Please help keep this repo and wiki up to date! 
