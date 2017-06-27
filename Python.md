@@ -9,7 +9,6 @@ My recommendation is to install Python 3.x and if you need Python 2 for somethin
 A lot of packages that you will use are already installed by default by Anaconda.
 
 Once you have installed Conda, take the [Test Drive.](https://conda.io/docs/test-drive.html#managing-conda)
-ttps://conda.io/docs/test-drive.html#managing-conda
 
 ## Python path
 
