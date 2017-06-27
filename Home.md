@@ -30,6 +30,8 @@ Note: there is a 1Gb limit on repositories. Therefore, don't add huge files to y
 
 We will write papers on latex, become familiar with latex! There are plenty of tutorials online. This repository contains some common latex templates.
 
+We will probably usually submit papers to Monthly Notices.
+
 I'd recommend getting [TexPad](https://www.texpad.com) for editing tex on your computer, I find that it makes paper writing faster.
 
 ## Bibdesk
