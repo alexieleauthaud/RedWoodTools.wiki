@@ -35,4 +35,6 @@ Learn python for astronomers with these tutorials.
 
 [Practical python for Astronomers](http://www.astrobetter.com/blog/2011/05/25/python4astronomers/)
 
+[A comprehensive list of other useful tutorials](http://www.astropython.org/tutorials/?)
+
 
