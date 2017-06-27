@@ -83,7 +83,7 @@ If you have both a laptop and a desktop, I'd recommend using _rsync_ in order to
 
 Please help keep this repo and wiki up to date! 
 Add useful files, documents, or demos so that we can all benefit!
-If you find a great resource, or a new trick, please share with the group, and add a page to this wiki. Don't ask me before adding something, just go ahead and do so!
+If you find a great resource, or a new trick, please share with the group, and add a page to this wiki. Don't ask me before adding something, just go ahead and do so! Just note that this is a public repository. Our team wiki is a private repository.
 
 ## Other Ressources
 
