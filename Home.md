@@ -4,7 +4,7 @@ This page contains a list of tools to get you up and running. The repository con
 
 ## Python
 
-To get started with your research, your most important task is to get up and running with python. Please look though the pages [Python](https://github.com/alexieleauthaud/RedWoodTools/wiki/Python) and [NoteBooks](https://github.com/alexieleauthaud/RedWoodTools/wiki/NoteBooks).
+To get started with your research, your most important task is to get up and running with python. Please go through [Python](https://github.com/alexieleauthaud/RedWoodTools/wiki/Python) and [NoteBooks](https://github.com/alexieleauthaud/RedWoodTools/wiki/NoteBooks).
 
 ## Slack Chat
 
