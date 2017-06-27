@@ -89,6 +89,10 @@ Come up with a smart and sustainable directory structure right from the beginnin
 * Private
 * Data : keep all your data stored in a separate directory. You may fill up your hard disk in which case it will then be easy to move the /Data directory into a separate hard drive for example. You may also want to exclude certain parts of the /Data directory from backup.
 
+## DS9
+
+Install [DS9](http://ds9.si.edu/site/Home.html) to view astronomy images ("fits" files).
+
 ## This Repository and Wiki
 
 Please help keep this repo and wiki up to date! 
