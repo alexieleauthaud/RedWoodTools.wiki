@@ -1,6 +1,6 @@
 # Welcome to our Research Group!
 
-Here is a list of the important things for you to complete in order to work with our team and to begin your research. 
+This page contains a list of tools to get you up and running. The repository contains demo files and other useful goodies. This list may sounds long, but completing these steps right away will save you a lot of time down the line. To begin working with our group, please start by going through this list and install and become familiar with these tools.
 
 ## Python
 
@@ -16,7 +16,7 @@ Make a github account for yourself [GitHub account](https://github.com/join).
 
 Request the [Student Developers Pack](https://education.github.com) which is free and will give you an unlimited number of private repositories.
 
-Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year). The team repository is different than your repository for your project.
+Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year). The team repository is independent from your repository for your project.
 
 Start a new repository for each new project that you are working on. Start a wiki page for your project. **I expect you to document your progress using this wiki space.** Go to _settings_ and _collaborators_ and add me as a collaborator on your project.
 
@@ -53,7 +53,7 @@ I expect you to read the archive and to become familiar with the literature in y
 Some other references and materials to become familiar with: [other reading materials ](https://github.com/alexieleauthaud/RedWoodTools/wiki/Other-Reading-Materials)
 
 You can also search for paper on [ADS](http://adsabs.harvard.edu/ads_abstracts.html).
-To search for a paper by Alice Alien type ^Alien in the search box.
+To search for a paper by Alice Alien type ^Alien,A in the search box.
 
 ## Overleaf
 
@@ -68,6 +68,27 @@ It is important that you find a way to keep notes on what you are doing, where y
 ## Sync between computers
 
 If you have both a laptop and a desktop, I'd recommend using _rsync_ in order to sync the two computers together.
+
+## Directory Structure
+
+Come up with a smart and sustainable directory structure right from the beginning. The directory structure that you put in place now will probably be what you use for the rest of your career! And you will reach a point where you have enough directories that finding files can become an issue. So start right away with something that is sustainable. An example might be
+
+
+* Work: putting all you work under one directory makes it easier to Rsync just this directory
+        - Project 1
+            - Code : this is your git repository
+            - Figures : you might choice to put the figures in the repository 
+       - Presentations
+
+       - Papers
+
+       - SideProjects: small tasks that you do for random people
+             - Bob
+             - Alice
+
+       - Proposals
+* Private
+* Data : keep all your data stored in a separate directory. You may fill up your hard disk in which case it will then be easy to move the /Data directory into a separate hard drive for example. You may also want to exclude certain parts of the /Data directory from backup.
 
 ## This Repository and Wiki
 
