@@ -14,7 +14,7 @@ We have a Slack channel for regular communication. Send me an email and remind m
 
 Make a github account for yourself [GitHub account](https://github.com/join).
 
-Request the [Student Developed Pack](https://education.github.com) which is free and will give you an unlimited number of private repositories.
+Request the [Student Developers Pack](https://education.github.com) which is free and will give you an unlimited number of private repositories.
 
 Send me your github account name and I will add you to our team's private repository (it will be called RedWoods2017 and we will make a new repository each year). The team repository is different than your repository for your project.
 
