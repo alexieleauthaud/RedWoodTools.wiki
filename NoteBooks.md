@@ -2,7 +2,7 @@
 
 These days, you are likely to do most of your coding in Jupyter notebooks. The Jupyter app should already come installed with Anaconda.
 
-To open a notebook, simply type _jupiter notebook_ at the command line.
+To open a notebook, simply type _jupiter notebook_ at the command line. Then to open a new notebook, find _new _and open _Python 3_.
 
 ## Issue with Sierra
 
