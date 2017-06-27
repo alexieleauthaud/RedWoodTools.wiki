@@ -92,9 +92,9 @@ Come up with a smart and sustainable directory structure right from the beginnin
 
    SideProjects: small tasks that you do for random people
       
-      - Bob
+     - Bob
 
-      - Alice
+     - Alice 
 
    Proposals
 
