@@ -12,7 +12,7 @@ We have a Slack channel for regular communication. Send me an email and remind m
 
 ## GitHub
 
-Make a github account for yourself [GitHub account](https://github.com/join).
+Make a [GitHub account](https://github.com/join).
 
 Request the [Student Developers Pack](https://education.github.com) which is free and will give you an unlimited number of private repositories.
 
