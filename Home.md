@@ -77,10 +77,9 @@ Come up with a smart and sustainable directory structure right from the beginnin
 
 
 * Work: putting all you work under one directory makes it easier to Rsync just this directory
-
-        Project 1
-            Code : this is your git repository
-            Figures : you might choice to put the figures in the repository 
+   Project 1
+     Code : this is your git repository
+      Figures : you might choice to put the figures in the repository 
        Project 2
        Presentations
        Papers
