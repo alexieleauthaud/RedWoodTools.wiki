@@ -80,9 +80,9 @@ Come up with a smart and sustainable directory structure right from the beginnin
 
    Project 1
 
-     Code : this is your git repository
+     - Code : this is your git repository
 
-     Figures : you might choice to put the figures in the repository 
+     - Figures : you might choice to put the figures in the repository 
 
    Project 2
 
@@ -92,9 +92,9 @@ Come up with a smart and sustainable directory structure right from the beginnin
 
    SideProjects: small tasks that you do for random people
       
-      Bob
+      - Bob
 
-      Alice
+      - Alice
 
    Proposals
 
