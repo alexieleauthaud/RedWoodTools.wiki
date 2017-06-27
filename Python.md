@@ -5,3 +5,28 @@
 First, install Python by using the Anaconda distribution: [Anaconda Python](https://www.continuum.io/downloads).
 
 My recommendation is to install Python 3.x and if you need Python 2 for something, then install Python 2 into a virtual environment.
+
+A lot of packages that you will use are already installed by default by Anaconda.
+
+Once you have installed Conda, take the [Test Drive.](https://conda.io/docs/test-drive.html#managing-conda)
+ttps://conda.io/docs/test-drive.html#managing-conda
+
+## Python path
+
+To add directories to your python path, edit the file .profile under your home directory and add:
+
+PYTHONPATH=${HOME}/usr/libpython:${PYTHONPATH}
+
+## Packages
+
+Install the Astropy package
+
+http://www.astropy.org
+
+Follow these [Tutorials.](http://www.astropy.org/astropy-tutorials/). These tutorials will show you how to match catalogs, and manipulate fits files (common data file format in astronomy).
+
+## Python Editor
+
+Many people like this 
+
+## Other tutorials
