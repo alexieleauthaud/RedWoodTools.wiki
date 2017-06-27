@@ -42,9 +42,11 @@ You can also use Bibdesk to keep track of the PDFs of papers that you want to pu
 
 Get a (free up to 5 Gb) dropbox account. You can use it to easily share files.
 
-## Vox Charta
+## Papers
 
 Get a [Vox Charta](http://ucsc.voxcharta.org) account and join the UCSC portal.
+
+To get started, familiarize yourself with these papers [Papers.](https://github.com/alexieleauthaud/RedWoodTools/wiki/Papers)
 
 ## Overleaf
 
