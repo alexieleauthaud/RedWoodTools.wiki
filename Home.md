@@ -34,6 +34,8 @@ We will probably usually submit papers to Monthly Notices.
 
 I'd recommend getting [TexPad](https://www.texpad.com) for editing tex on your computer, I find that it makes paper writing faster.
 
+A convenient set of latex templates (for writing reports, proposals) can be found on [the overleaf website.](https://www.overleaf.com/gallery/tagged/research-proposal#.WVaJChiZOZo)
+
 ## Bibdesk
 
 You need a system to manage references. I would recommend using [BibDesk](BibDesk). I maintain one giant file (all_refs.bib) that contains all my references and I just add new references with time. On ADS simply look at the bottom for "bibtex entry for this abstract". You will end up on a page like [this one.](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2012ApJ...744..159L&data_type=BIBTEX&db_key=AST&nocookieset=1). Copy paste the "@ARTICLE ..." text into BibDesk. Use command K to generate an automatic citation key. Save the file!
