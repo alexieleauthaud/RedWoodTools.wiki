@@ -4,6 +4,12 @@ These days, you are likely to do most of your coding in Jupyter notebooks. The J
 
 To open a notebook, simply type _jupyter notebook_ at the command line. Then to open a new notebook, find _new_ and open _Python 3_.
 
+
+## Motivation and Workflow
+
+You can find a justification on why notebooks are useful and how to organize your workflow here:
+[motivation and workflow](http://pgbovine.net/ipython-notebook-first-impressions.htm)
+
 ## Issue with Sierra
 
 There is an issue with Sierra in which you can't open a notebook from the command line.  Please follow these steps to fix it:
