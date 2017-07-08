@@ -107,6 +107,10 @@ Come up with a smart and sustainable directory structure right from the beginnin
 
 Install [DS9](http://ds9.si.edu/site/Home.html) to view astronomy images ("fits" files).
 
+## TopCat
+
+[TopCat](http://www.star.bris.ac.uk/~mbt/topcat/) is a very useful interactive tool to visualize and explore data. Install TopCat and try to read in some data files. It can read both ascii or fits. Fits files are a common data format in Astronomy.
+
 ## This Repository and Wiki
 
 Please help keep this repo and wiki up to date! 
