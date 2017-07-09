@@ -1,8 +1,6 @@
 # Papers
 
-I expect you to read the archive and to become familiar with the literature in your field.
-
-To get started, please familiarize yourself with these papers:
+I expect you to read the archive and to become familiar with the literature in your field. Here are some useful papers to get started:
 
 * [HSC overview paper](http://adsabs.harvard.edu/abs/2017arXiv170405858A)
 
@@ -33,3 +31,7 @@ To get started, please familiarize yourself with these papers:
 If you are working on gravitational lensing, this is long, but it would be useful to read:
 
 * [Mandelbaum et al. 2015, GREAT3](http://adsabs.harvard.edu/abs/2015MNRAS.450.2963M)
+
+And there and many many useful lectures that you can watch online from the Dark Every School organized by the Dark Energy Science Collaboration (DESC):
+
+[DE School lectures](http://www.lsst-desc.org/DEschool#kirkby2)
