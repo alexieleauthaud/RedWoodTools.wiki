@@ -1,8 +1,8 @@
 # Highly recommended
 
-For graduate students and above, I'd highly recommend working through the slides from Frank van den Bosh's class [Theory of Galaxy Formation](https://campuspress.yale.edu/astro610/)
+For graduate students and above, I'd highly recommend working through the slides from Frank van den Bosh's class [Theory of Galaxy Formation](https://campuspress.yale.edu/astro610/).
 
-They are an excellent summary of the Mo, van den Bosch and White textbook and the materials covered and highly relevant to my research and will give you the necessary background for your research topics as well.
+They are an excellent summary of the Mo, van den Bosch and White textbook and the materials covered and highly relevant to my research and are likely to give you the necessary background for your research topics as well.
 
 # Other Reading Materials
 
