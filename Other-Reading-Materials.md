@@ -14,6 +14,10 @@ They are an excellent summary of the Mo, van den Bosch and White textbook and th
 
 * You can listen to online talks from the KITP conference on the [Galaxy Halo connection](http://online.kitp.ucsb.edu/online/galhalo_c17/). I would recommend the [theory overview](http://online.kitp.ucsb.edu/online/galhalo_c17/hearin/), the [observational overview](http://online.kitp.ucsb.edu/online/galhalo_c17/mandelbaum/) and the [CDM halo review.](http://online.kitp.ucsb.edu/online/galhalo_c17/diemer/)
 
+# Dark Energy related lessons from the LSST Dark Energy Science Collaboration (DESC)
+
+[LSST Dark Energy School](http://www.lsst-desc.org/DEschool)
+
 # Large Surveys to know about:
 
 * The [Hyper Suprime Cam Survey](http://hsc.mtk.nao.ac.jp/ssp/)
