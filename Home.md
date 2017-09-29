@@ -22,7 +22,7 @@ Start a new repository for each new project that you are working on. Start a wik
 
 Add a link to your project repository to the wiki page of our groups private repository (e.g RedWoods2017)
 
-Become familiar with how to use git. There are plenty of tutorials online. 
+Become familiar with how to use git. There are plenty of tutorials online. Here is a [git tutorial](https://github.com/ucsc-astro/coffee/blob/master/16_10_20_git/discussion.md) for example.
 
 Note: there is a 1Gb limit on repositories. Therefore, don't add huge files to your repository! You should make sure that all your code for your project is on github. But don't add data files (unless they are small).
 
