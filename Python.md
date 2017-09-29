@@ -36,4 +36,7 @@ Learn python for astronomers with these tutorials.
 
 [A comprehensive list of other useful tutorials](http://www.astropython.org/tutorials/?)
 
+# A UCSC list of python examples and demos
+
+https://github.com/ucsc-astro
 
