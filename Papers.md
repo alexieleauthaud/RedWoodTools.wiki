@@ -10,6 +10,8 @@ I expect you to read the archive and to become familiar with the literature in y
 
 * [Mandelbaum et al. 2017](http://adsabs.harvard.edu/abs/2016MNRAS.457.3200M)
 
+* [Mandelbaum et al. 2017b](https://arxiv.org/abs/1710.03235)
+
 * [Hearin et al. 2016 HaloTools](http://adsabs.harvard.edu/abs/2016arXiv160604106H)
 
 * [Diemer et al. 2015](http://adsabs.harvard.edu/abs/2015ApJ...799..108D)
