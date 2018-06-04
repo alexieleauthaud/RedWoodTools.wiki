@@ -7,11 +7,11 @@ Read though the main https://financial.ucsc.edu/Pages/Travel_Process.aspx[UCSC t
 Most straightforward option is to book all of your travel by yourself, and then to get reimbursed later. Some grants require the "fly america act" meaning that you can only use certain carriers. You will need to check with me first depending on which grant we are using. For renting a car, you need to use connecxus to get the university car insurance
 
 If you don't have enough funds to cover the travel, we can book and pay for the flight via connexxus. However, it involves more paperwork. The steps are as follows:
-.  Go to connexus from the main travel page and figure out how much the flight will cost. Print out the page that shows the price of the airfare that you want to purchase
-. We then need to do a travel advance. Go to the travel page above, download and fill in the Travel advance form. Follow the https://financial.ucsc.edu/Pages/Forms_Help_Travel.aspx#left[instructions]
-. Bring the form to me to get the FOPAL and signature. Stable together with the page showing the airfare.
-. Send to the FAST office (mailstop is FAST)
-. They will generate a trip number. You can use this trip numbers to buy the flight on connexxus. I have never done this but I am told there is a funny thing in which it asks for a credit card even if you don't need it. If confused, there is a number you can call to make the reservation.
+..   Go to connexus from the main travel page and figure out how much the flight will cost. Print out the page that shows the price of the airfare that you want to purchase
+. . We then need to do a travel advance. Go to the travel page above, download and fill in the Travel advance form. Follow the https://financial.ucsc.edu/Pages/Forms_Help_Travel.aspx#left[instructions]
+. . Bring the form to me to get the FOPAL and signature. Stable together with the page showing the airfare.
+. . Send to the FAST office (mailstop is FAST)
+. . They will generate a trip number. You can use this trip numbers to buy the flight on connexxus. I have never done this but I am told there is a funny thing in which it asks for a credit card even if you don't need it. If confused, there is a number you can call to make the reservation.
 
 ## Renting a car
 
@@ -19,11 +19,11 @@ Renting a car should be done on connexxus. This way you get the university car i
 
 ## Insurance
 
-Before traveling abroad, you need to register your trip with UC away. The forms can be found [here](https://risk.ucsc.edu/insurance/insurance-programs/travel-insurance.html).
+Before traveling abroad, you need to register your trip with UC away. The forms can be found https://risk.ucsc.edu/insurance/insurance-programs/travel-insurance.html[here].
 
 ## Taking Vacation
 
-If you are taking vacation along the way, you may need to provide an airfare cost analysis, comparing the cost of direct travel to the business destination, to the cost of mixed personal and business travel. Some information about how to do this is given on the [travel tip page](https://financial.ucsc.edu/Pages/travel_keys.aspx).
+If you are taking vacation along the way, you may need to provide an airfare cost analysis, comparing the cost of direct travel to the business destination, to the cost of mixed personal and business travel. Some information about how to do this is given on the https://financial.ucsc.edu/Pages/travel_keys.aspx[travel tip page].
 
 ## Reimbursement
 
@@ -32,4 +32,10 @@ For reimbursement, you need to fill in the post travel expense form, bring it to
 If the receipts are in a foreign currency. You need to convert all of the receipts with this 
 
 Current converter
+
+The maximum per diem per country is given https://aoprals.state.gov/web920/per_diem.asp[here].
+
+## Entertainement
+
+This is a specific online form - fill in https://financial.ucsc.edu/Pages/Entertainment_Process.aspx[this form], attach receipts, and send to Carrey
 
