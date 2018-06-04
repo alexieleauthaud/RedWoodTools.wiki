@@ -1,8 +1,6 @@
 # Information about travel
 
-Read though the main [UCSC travel page](https://financial.ucsc.edu/Pages/Travel_Process.aspx)
-
-Please go through [Python](https://github.com/alexieleauthaud/RedWoodTools/wiki/Python) 
+Read though the main https://financial.ucsc.edu/Pages/Travel_Process.aspx[UCSC travel page]
 
 ## Booking travel
 
@@ -10,7 +8,7 @@ Most straightforward option is to book all of your travel by yourself, and then 
 
 If you don't have enough funds to cover the travel, we can book and pay for the flight via connexxus. However, it involves more paperwork. The steps are as follows:
 1) Go to connexus from the main travel page and figure out how much the flight will cost. Print out the page that shows the price of the airfare that you want to purchase
-2) We then need to do a travel advance. Go to the travel page above, download and fill in the Travel advance form. Follow the [instructions](https://financial.ucsc.edu/Pages/Forms_Help_Travel.aspx#left)
+2) We then need to do a travel advance. Go to the travel page above, download and fill in the Travel advance form. Follow the https://financial.ucsc.edu/Pages/Forms_Help_Travel.aspx#left[instructions]
 3) Bring the form to me to get the FOPAL and signature. Stable together with the page showing the airfare.
 4) Send to the FAST office (mailstop is FAST)
 5) They will generate a trip number. You can use this trip numbers to buy the flight on connexxus. I have never done this but I am told there is a funny thing in which it asks for a credit card even if you don't need it. If confused, there is a number you can call to make the reservation.
