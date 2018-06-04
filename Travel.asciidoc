@@ -34,9 +34,7 @@ If you are taking vacation along the way, you may need to provide an airfare cos
 
 For reimbursement, you need to fill in the post travel expense form, bring it to be for signature, attach all of your receipts, and then send it to Carey Oden in the PBSCI Business Office for reimbursement.
 
-If the receipts are in a foreign currency. You need to convert all of the receipts with this 
-
-Current converter
+If the receipts are in a foreign currency. You need to convert all of the receipts with this https://www.oanda.com/currency/converter/[Current converter]. You need to put in the number for each receipt (it wants the exact day of each receipt which is a pain) and print out each page and attach it to the post travel reimbursement form.
 
 The maximum per diem per country is given https://aoprals.state.gov/web920/per_diem.asp[here].
 
