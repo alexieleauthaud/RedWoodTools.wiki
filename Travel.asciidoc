@@ -1,6 +1,8 @@
 # Information about travel
 
-Read though the main [UCSC travel page](https://financial.ucsc.edu/Pages/Travel_Process.aspx).
+Read though the main [UCSC travel page](https://financial.ucsc.edu/Pages/Travel_Process.aspx)
+
+Please go through [Python](https://github.com/alexieleauthaud/RedWoodTools/wiki/Python) 
 
 ## Booking travel
 
@@ -32,5 +34,4 @@ For reimbursement, you need to fill in the post travel expense form, bring it to
 If the receipts are in a foreign currency. You need to convert all of the receipts with this 
 
 Current converter
-
 
