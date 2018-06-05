@@ -2,6 +2,12 @@
 
 Read though the main https://financial.ucsc.edu/Pages/Travel_Process.aspx[UCSC travel page]
 
+## To get paid
+
+You need to fill in and submit the https://financial.ucsc.edu/Pages/Payee_Resources.aspx[Payee set up 204 form].
+
+You only need to do this once.
+
 ## Booking travel
 
 Most straightforward option is to book all of your travel by yourself, and then to get reimbursed later. Some grants require the "fly america act" meaning that you can only use certain carriers. You will need to check with me first depending on which grant we are using. For renting a car, you need to use connecxus to get the university car insurance
@@ -41,4 +47,3 @@ The maximum per diem per country is given https://aoprals.state.gov/web920/per_d
 ## Entertainement
 
 This is a specific online form - fill in https://financial.ucsc.edu/Pages/Entertainment_Process.aspx[this form], attach receipts, and send to Carrey
-
