@@ -46,7 +46,7 @@ You can also use Bibdesk to keep track of the PDFs of papers that you want to pu
 
 Get a (free up to 5 Gb) dropbox account. You can use it to easily share files.
 
-## Papers
+## The Science
 
 Get a [Vox Charta](http://ucsc.voxcharta.org) account and join the UCSC portal.
 
