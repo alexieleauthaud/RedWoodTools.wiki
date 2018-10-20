@@ -33,7 +33,7 @@ Start writing your paper as soon as you start with analysis. Here is how to get 
 5. Put in the sections. The standard format is: abstract, introduction, data, methods, results, discussion, summary and conclusion. Modify this as you see necessary. For example, sometime you may need a ‘theoretical framework’. Not all papers have a discussion section.
 6. Start to fill in the sections with simple sentences and a simple description of what you plan to write about. By doing this, you can start to flesh out the subsections. You are looking to put subsections in the correct logical flow. For example, in one subsection you might write.
 
-_This is how we measure galaxy-galaxy lensing. Lensing equations go here. The radial bins that we use go from r=0.1 to R=10 Mpc. We use 10 bins. Describe how we apply calibration factors. We use jack-knife to get errors. Describe here what kind of errors are captured via jack-knife. Our signal is measured in physical units. _
+_This is how we measure galaxy-galaxy lensing. Lensing equations go here. The radial bins that we use go from r=0.1 to R=10 Mpc. We use 10 bins. Describe how we apply calibration factors. We use jack-knife to get errors. Describe here what kind of errors are captured via jack-knife. Our signal is measured in physical units._
 
 7. In your draft, write the key central questions in your introduction (just a few sentences is fine). Write a short paragraph that starts with “the goal of this paper is” (see second to last paragraph in the Bundy et al example). Just use simple words for now, doesn’t have to yet be publication ready.
 Add the standard sections to the introduction (cosmology etc).
