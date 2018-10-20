@@ -71,18 +71,18 @@ Before sending me a draft:
 
 Always spell out what you halo mass is (virial? critical?)
 
-\newcommand{\photoz}{photo-$z$~}
-\newcommand{\photozs}{photo-$z$s~}
-\newcommand{\zphot}{\ensuremath{z_\mathrm{phot}}}
-\newcommand{\dsrand}{\ensuremath{\Delta\Sigma_\mathrm{rand}}}
-\newcommand{\dsx}{\ensuremath{\Delta\Sigma_\times}}
-\newcommand{\h}{\ensuremath{h^{-1}}~}
+* \newcommand{\photoz}{photo-$z$~}
+* \newcommand{\photozs}{photo-$z$s~}
+* \newcommand{\zphot}{\ensuremath{z_\mathrm{phot}}}
+* \newcommand{\dsrand}{\ensuremath{\Delta\Sigma_\mathrm{rand}}}
+* \newcommand{\dsx}{\ensuremath{\Delta\Sigma_\times}}
+* \newcommand{\h}{\ensuremath{h^{-1}}~}
 
 Always spell out explicitly what you halo mass is (virial? critical? 200b?)
 
 Cite properly. Here is a paragraph with examples.
 
-Since its first detection two decades ago by \citet{Brainerd:1996}, g-g lensing has matured from a low signal-to-noise ($S/N$) novelty into a sophisticated cosmological probe with recent measurements reaching out to scales beyond 50 \h Mpc with high signal-to-noise \citep[\eg][]{Mandelbaum:2013}. With new large lensing surveys such as the Dark Energy Survey \citep[DES,][]{Dark-Energy-Survey-Collaboration:2016}, the Kilo Degree Survey (KiDS, \citealt{Kuijken:2015}), and the Hyper Suprime Cam (HSC) survey\footnote{\url{http://hsc.mtk.nao.ac.jp/ssp/}} collecting high quality lensing data for thousands of square degrees, g-g lensing measurements will soon reach even greater precision. Space-based lensing missions such as \textit{Euclid} \citep{Laureijs:2011} and the Wide Field Infrared Survey Telescope \citep[WFIRST,][]{Spergel:2013} will launch within the next decade with even greater capabilities and in tandem, the Large Synoptic Survey Telescope \citep[LSST,][]{LSST-Science-Collaboration:2009} will collect 20,000 deg$^2$ of lensing quality data.
+_Since its first detection two decades ago by \citet{Brainerd:1996}, g-g lensing has matured from a low signal-to-noise ($S/N$) novelty into a sophisticated cosmological probe with recent measurements reaching out to scales beyond 50 \h Mpc with high signal-to-noise \citep[\eg][]{Mandelbaum:2013}. With new large lensing surveys such as the Dark Energy Survey \citep[DES,][]{Dark-Energy-Survey-Collaboration:2016}, the Kilo Degree Survey (KiDS, \citealt{Kuijken:2015}), and the Hyper Suprime Cam (HSC) survey\footnote{\url{http://hsc.mtk.nao.ac.jp/ssp/}} collecting high quality lensing data for thousands of square degrees, g-g lensing measurements will soon reach even greater precision. Space-based lensing missions such as \textit{Euclid} \citep{Laureijs:2011} and the Wide Field Infrared Survey Telescope \citep[WFIRST,][]{Spergel:2013} will launch within the next decade with even greater capabilities and in tandem, the Large Synoptic Survey Telescope \citep[LSST,][]{LSST-Science-Collaboration:2009} will collect 20,000 deg$^2$ of lensing quality data._
 
 Notice how to use \citep, \citet, and \citealt.
 
