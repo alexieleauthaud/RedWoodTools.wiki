@@ -50,7 +50,7 @@ Get a (free up to 5 Gb) dropbox account. You can use it to easily share files.
 
 Get a [Vox Charta](http://ucsc.voxcharta.org) account and join the UCSC portal.
 
-To get started, familiarize yourself with these [papers](https://github.com/alexieleauthaud/RedWoodTools/wiki/TheScience).
+To get started, familiarize yourself with these [papers](https://github.com/alexieleauthaud/RedWoodTools/wiki/The Science).
 
 I expect you to read the archive and to become familiar with the literature in your field. If you see a paper of interest to the group, please post in our slack channel.
 
