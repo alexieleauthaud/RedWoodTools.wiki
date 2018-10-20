@@ -84,6 +84,8 @@ Notice how to use \citep, \citet, and \citealt.
 
 ## Examples of standard sections of the introduction
 
+There are two standard sections in the introduction. One that presents the layout of the paper. And one that states basic assumptions. Here are some examples:
+
 Present sections and at the same time a preview of results:
 
 _This paper presents a high signal-to-noise ($S/N=30$) g-g lensing measurements for the BOSS ``constant mass" (CMASS) sample using 250 degrees$^2$ of lensing data (Sections  \ref{data} and \ref{ds_computation}). We show that the amplitude of the lensing signal is in tension with predictions from a variety of BOSS mock catalogs that reproduce the clustering of CMASS (Section \ref{results}). This may indicate that our data prefer a low value of the amplitude of matter fluctuations at low redshifts, a failure of standard models of the galaxy-halo connection, or may be a signature of the effect of baryons on the matter distribution. A discussion of our results, including detailed tests for systematic effects, is presented in Section {\ref{discussion} and summarized in Section \ref{conclusions}._
