@@ -6,7 +6,7 @@ Writing papers is not easy. These steps will help you get started and to learn t
 
 Read the papers below in order to learn how to write a good paper. Don’t read these papers for their science content. Instead, read them to understand 1) what their structure is, 2) the kind of phrases that are used, 3) how to write captions, 4) writing style used in astronomy, 5) notation style (e.g. photo$z$’s, stellar mass $M_{\odot}$, halo mass $M_{\rm 200 b}$).
 
-This is an observational paper. 
+This is an observational paper. xxx
 
 Read this paper three times.
 First, just read the paper (doesn’t matter if you don’t understand the science). Read with an eye to how the papers “flows”. How are arguments presented?
@@ -14,11 +14,9 @@ Second, read and look at the structure and all of the text I added in blue
 Third, look at the text highlighted in magenta. These are examples of useful phrase constructions that you can use in your papers.
 
 
-Now here are some other papers to read.
+Now here are some other papers to read. xxx
 
 Read and pay attention to how the structures are different. Also read text in highlight to get ideas about how to structure phrases and arguments.
-
-xxx
 
 When you get stuck writing you own paper (e.g., how to write a caption). Come back and look at what these papers did and copy what they did. Don’t plagiarize (don’t copy the text!). But do copy the structure, the style, and stuff like that. For example, you can copy the layout of the results section, etc, etc. You can look and see how a discussion section was structured. Use these papers to look and see what common notation is, how to write captions, etc ….
 
@@ -68,8 +66,6 @@ Before sending me a draft:
 * Reference figures from the proper places in the draft (even if there is no other text). You can sample write:  Figure \ref{myfig} displays this. Then your figures will be in the right order. It is hard to read a draft when the figures are out of order.
 
 ## Common notation
-
-Always spell out what you halo mass is (virial? critical?)
 
 * \newcommand{\photoz}{photo-$z$~}
 * \newcommand{\photozs}{photo-$z$s~}
