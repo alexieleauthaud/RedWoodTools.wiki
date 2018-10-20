@@ -65,6 +65,10 @@ Sometimes we will use an online paper editor to work on paper together. We will 
 
 Sign up for an overleaf account.
 
+## Writing Paper
+
+Writing your first paper isn' easy, I wrote up a lot of details on how to get started on [WritingPapers](https://github.com/alexieleauthaud/RedWoodTools/wiki/writingpapers).
+
 ## Evernote
 
 It is important that you find a way to keep notes on what you are doing, where your files are located, and so on and so forth. While you may not have many files right now, you will quickly discover that it may become difficult to find code that you wrote only a year ago! I'd recommend getting [Evernote](https://evernote.com). I use it to keep notes on **everything**.
