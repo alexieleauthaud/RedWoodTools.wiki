@@ -142,7 +142,7 @@ Here is the notation that I will use when commenting on your papers:
 * LOGIC: logical connection with previous paragraph or phrase needs to be clarified.
 * C: improper use of citation style
 * E: sentence isn't english, needs to be rewritten
-* TL: sentences are too long. Need to be shortened.
+* TL: sentences are too long. Needs to be shortened.
 
 ## Other stuff
 
