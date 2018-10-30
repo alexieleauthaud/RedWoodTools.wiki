@@ -132,6 +132,18 @@ _the AB system._
 
 (don’t copy these word for word because that would be plagiarism)
 
+## Comments
+
+Here is the notation that I will use when commenting on your papers:
+* Underline: an item that needs to be fixed that is one of the standard things that you should know (things described in this page, proper citations, spell out acronyms, etc ....). 
+* S: spelling
+* AKW: awkward phrase. To be re-written more clearly.
+* FLOW: flow of the paragraph/section needs to be improved.
+* LOGIC: logical connection with previous paragraph or phrase needs to be clarified.
+* C: improper use of citation style
+* E: sentence isn't english, needs to be rewritten
+* TL: sentences are too long. Need to be shortened.
+
 ## Other stuff
 
 url’s sometimes break things. You can try this.
