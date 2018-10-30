@@ -6,15 +6,24 @@ Writing papers is not easy. These steps will help you get started and to learn t
 
 Read the papers below in order to learn how to write a good paper. Don’t read these papers for their science content. Instead, read them to understand 1) what their structure is, 2) the kind of phrases that are used, 3) how to write captions, 4) writing style used in astronomy, 5) notation style (e.g. photo$z$’s, stellar mass $M_{\odot}$, halo mass $M_{\rm 200 b}$).
 
-This is an observational paper. xxx
+This is an observational paper: 
 
 Read this paper three times.
 First, just read the paper (doesn’t matter if you don’t understand the science). Read with an eye to how the papers “flows”. How are arguments presented?
 Second, read and look at the structure and all of the text I added in blue
 Third, look at the text highlighted in magenta. These are examples of useful phrase constructions that you can use in your papers.
 
+Now here are some other papers to read: 
 
-Now here are some other papers to read. xxx
+https://arxiv.org/pdf/1809.07326.pdf
+
+https://arxiv.org/pdf/1609.04402.pdf
+
+https://arxiv.org/pdf/1211.6804.pdf
+
+https://arxiv.org/pdf/1504.05578.pdf
+
+http://adsabs.harvard.edu/abs/2012MNRAS.426.2719R
 
 Read and pay attention to how the structures are different. Also read text in highlight to get ideas about how to structure phrases and arguments.
 
