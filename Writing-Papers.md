@@ -72,7 +72,7 @@ Before sending me a draft:
 * Always spell check 
 * Make sure figure have proper labels and captions
 * Make figures look nice. In the early phases of a draft, you will have simple sentences in the draft, that is totally fine. But I do want you to make the figures start to look publication quality right at the beginning when you put them in.
-* Reference figures from the proper places in the draft (even if there is no other text). You can sample write:  Figure \ref{myfig} displays this. Then your figures will be in the right order. It is hard to read a draft when the figures are out of order.
+* Reference figures from the proper places in the draft (even if there is no other text). You can simply write:  Figure \ref{myfig} displays this. Then your figures will be in the right order. It is hard to read a draft when the figures are out of order.
 
 ## Common notation
 
