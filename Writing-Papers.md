@@ -36,7 +36,7 @@ In the arxive, it can be useful to know that you can download the latex source f
 Start writing your paper as soon as you start with analysis. Here is how to get started :
 
 1. Download the MNRAS template for papers. It is also available on this repo.
-2. Pick a citation manager (bibdesk, zotero, mandaley, …)
+2. Pick a citation manager (bibdesk, zotero, mendeley, …)
 3. Either write your paper in overleaf (online), or using TexPad (on your computer)
 4. Pick a title
 5. Put in the sections. The standard format is: abstract, introduction, data, methods, results, discussion, summary and conclusion. Modify this as you see necessary. For example, sometime you may need a ‘theoretical framework’. Not all papers have a discussion section.
