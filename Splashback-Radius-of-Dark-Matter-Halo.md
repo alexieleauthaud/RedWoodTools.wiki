@@ -1,5 +1,10 @@
 
+### Introduction
+
+* Read the introduction by [Benedikt Diemer on his webpage](http://www.benediktdiemer.com/research/splashback/):
 > "...A more natural halo boundary is provided by the splashback radius, $R_{\rm sp}$, the radius where particles reach the apocenter of their first orbit after infall...Particles at the apocenter of their first orbit pile up due to their low radial velocity, creating a caustic that manifests itself as a sharp drop in the density profile. This so-called splashback radius represents a clear boundary between matter orbiting in the halo and matter on a first infall toward the halo." 
+
+![](https://github.com/dr-guangtou/daily_astroph/blob/master/figure/benedikt_splashback_spherical.png)
 
 ### Reviews
 
@@ -27,6 +32,9 @@
 * [Renneby, Hilbert & Angulo 2018 - Halo mass and weak galaxy-galaxy lensing profiles in rescaled cosmological N-body simulations](http://adsabs.harvard.edu/abs/2018MNRAS.479.1100R)
 
 ### Observational constraints
+
+![Chang2018](https://github.com/dr-guangtou/daily_astroph/blob/master/figure/chang2018_1.png)
+(Figure from Chang et al. 2018. Claimed detection of splashback radius around redMaPPer clusters using DES)
 
 * [Niikura et al. 2015 - Detection of universality of dark matter profile from Subaru weak lensing measurements of 50 massive clusters](http://adsabs.harvard.edu/abs/2015PASJ...67..103N)
     - No detection of splashback signature. 
