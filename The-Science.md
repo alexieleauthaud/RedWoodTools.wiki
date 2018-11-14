@@ -37,3 +37,7 @@ If you are working on gravitational lensing, this is long, but it would be usefu
 And there and many many useful lectures that you can watch online from the Dark Every School organized by the Dark Energy Science Collaboration (DESC):
 
 [DE School lectures](http://www.lsst-desc.org/DEschool#kirkby2)
+
+## Reading Lists
+
+* [Cosmology with galaxy clusters](https://github.com/alexieleauthaud/RedWoodTools/wiki/Cosmology-with-Galaxy-Clusters)
