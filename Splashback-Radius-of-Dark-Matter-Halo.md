@@ -50,6 +50,10 @@
     - **Important** Claim detection: "we find strong evidence of a splashback-like steepening of the galaxy density profile"
 * [Contigiani, Hoekstra & Bahe 2018 - Weak lensing constraints on splashback around massive clusters](https://arxiv.org/abs/1809.10045)
     - Unclear, "We do not detect a significant steepening", but gives a constraint.
+* [Shin et al. 2018 arXiv:1811 - Measurement of the Splashback Feature around SZ-selected Galaxy Clusters with DES, SPT and ACT](https://arxiv.org/abs/1811.06081)
+    - **Detection** using galaxy number density profile around SZ selected clusters
+    - `R_sp` consistent with prediction from simulation, in different with optically selected clusters
+    - Blue galaxies show just power law profile without splashback signiture, consistent with first infall
 
 ### About accretion rate 
 
