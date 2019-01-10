@@ -38,11 +38,7 @@ A convenient set of latex templates (for writing reports, proposals) can be foun
 
 ## Citation manager
 
-You need a system to manage references. I would recommend using Zotero. More details can be given [on this webpage](http://research.library.gsu.edu/zotero).
-
- [BibDesk](BibDesk). I maintain one giant file (all_refs.bib) that contains all my references and I just add new references with time. On ADS simply look at the bottom for "bibtex entry for this abstract". You will end up on a page like [this one.](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2012ApJ...744..159L&data_type=BIBTEX&db_key=AST&nocookieset=1). Copy paste the "@ARTICLE ..." text into BibDesk. Use command K to generate an automatic citation key. Save the file!
-
-You can also use Bibdesk to keep track of the PDFs of papers that you want to pull up often. Don't save PDFs for all your references, just the papers that you want to have handy. I save my PDFs under dropbox so that I can access them from both my desktop and from my laptop. This will come in handy: [ADSBIBDESK](https://pypi.python.org/pypi/adsbibdesk/3.2.0). Learn how to use it!
+You need a system to manage references. I would recommend using Zotero (because it is free). More details can be given [on this webpage](http://research.library.gsu.edu/zotero).
 
 ## Dropbox
 
@@ -67,7 +63,7 @@ Sometimes we will use an online paper editor to work on paper together. We will 
 
 Sign up for an overleaf account.
 
-## Writing Paper
+## Writing Papers
 
 Writing your first paper isn' easy, I wrote up a lot of details on how to get started on [WritingPapers](https://github.com/alexieleauthaud/RedWoodTools/wiki/writingpapers).
 
