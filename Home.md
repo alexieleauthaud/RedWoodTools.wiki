@@ -1,6 +1,6 @@
 # Welcome to our Research Group!
 
-This page contains a list of tools to get you up and running. The repository contains demo files and other useful goodies. This list may sounds long, but completing these steps right away will save you a lot of time down the line. To begin working with our group, please start by going through this list, install, and become familiar with these tools.
+This page contains a list of tools to get you up and running. The repository contains demo files and other useful goodies. This list may sound long, but completing these steps right away will save you a lot of time down the line. To begin working with our group, please start by going through this list, install, and become familiar with these tools.
 
 ## Python
 
@@ -24,7 +24,7 @@ Add a link to your project repository to the wiki page of our groups private rep
 
 Become familiar with how to use git. There are plenty of tutorials online. Here is a [git tutorial](https://github.com/ucsc-astro/coffee/blob/master/16_10_20_git/discussion.md) for example.
 
-Note: there is a 1Gb limit on repositories. Therefore, don't add huge files to your repository! You should make sure that all your code for your project is on github. But don't add data files (unless they are small).
+Note: there is a 1Gb limit on repositories and a 100Mb limit on files. Therefore, don't add huge files to your repository! You should make sure that all your code for your project is on github. But don't add data files (unless they are small). Check out [git large file storage](https://git-lfs.github.com/) if you really really want to upload large data files.
 
 ## Latex
 
@@ -65,7 +65,7 @@ Sign up for an overleaf account.
 
 ## Writing Papers
 
-Writing your first paper isn' easy, I wrote up a lot of details on how to get started on [WritingPapers](https://github.com/alexieleauthaud/RedWoodTools/wiki/writingpapers).
+Writing your first paper isn't easy, I wrote up a lot of details on how to get started on [WritingPapers](https://github.com/alexieleauthaud/RedWoodTools/wiki/writingpapers).
 
 ## Evernote
 
