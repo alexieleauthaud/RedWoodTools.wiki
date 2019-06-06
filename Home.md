@@ -8,7 +8,7 @@ To get started with your research, your most important task is to get up and run
 
 ## Working with Astronomical Data
 
-You will find a lot of useful information in this document: [Working with Astronomical Data](https://arxiv.org/abs/1905.13189)! Please look at this document. It covers python, working with images, spectra, ....
+You will find a lot of useful information in this document: [Working with Astronomical Data](https://arxiv.org/abs/1905.13189). Please look at this document. It covers python, working with images, spectra, ....
 
 ## Slack Chat
 
