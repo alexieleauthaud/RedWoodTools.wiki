@@ -6,6 +6,10 @@ This page contains a list of tools to get you up and running. The repository con
 
 To get started with your research, your most important task is to get up and running with python. Please go through [Python](https://github.com/alexieleauthaud/RedWoodTools/wiki/Python) and [NoteBooks](https://github.com/alexieleauthaud/RedWoodTools/wiki/NoteBooks).
 
+## Working with Astronomical Data
+
+You will find a lot of useful information in this document: [Working with Astronomical Data](https://arxiv.org/abs/1905.13189)! Please look at this document. It covers python, working with images, spectra, ....
+
 ## Slack Chat
 
 We have a Slack channel for regular communication. Send me an email and remind me to add you to our Slack channel. Slack is great for quick day-to-day messages, but is not a good way to keep track of plots and progress on your project. In order to keep track of your project, we will use GitHub and the wiki associated with github (like this one!).
