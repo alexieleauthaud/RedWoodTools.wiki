@@ -141,6 +141,7 @@ Here is the notation that I will use when commenting on your papers:
 * FLOW: flow of the paragraph/section needs to be improved.
 * LOGIC: logical connection with previous paragraph or phrase needs to be clarified.
 * C: improper use of citation style
+* CITE: citation needed
 * E: sentence isn't english, needs to be rewritten
 * TL: sentences are too long. Needs to be shortened.
 
