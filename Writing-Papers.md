@@ -144,6 +144,7 @@ Here is the notation that I will use when commenting on your papers:
 * CITE: citation needed
 * E: sentence isn't english, needs to be rewritten
 * TL: sentences are too long. Needs to be shortened.
+* A: acronym. Either spell it out if used for the first time. Or you have already spelled this out and you should be suing the acronym.
 
 ## Other stuff
 
