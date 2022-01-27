@@ -32,7 +32,7 @@ Many people like the [Sublime Text python editor.](https://www.sublimetext.com)
 
 Learn python for astronomers with these tutorials.
 
-[Free book and tutorials, great ressource](https://github.com/alexieleauthaud/RedWoodTools/)
+[Free book and tutorials, great resource](https://prappleizer.github.io)
 
 [Practical python for Astronomers](http://www.astrobetter.com/blog/2011/05/25/python4astronomers/)
 
