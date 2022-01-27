@@ -69,7 +69,7 @@ Sign up for an overleaf account.
 
 ## Writing Papers
 
-Writing your first paper isn't easy, I wrote up a lot of details on how to get started on [WritingPapers](https://github.com/alexieleauthaud/RedWoodTools/wiki/writingpapers).
+Writing your first paper isn't easy, I wrote up a lot of details on how to get started on [WritingPapers](https://github.com/alexieleauthaud/RedWoodTools/wiki/Writing-Papers).
 
 ## Evernote
 
